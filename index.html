@@ -113,8 +113,71 @@
 
         <ul class="works-list">
           <li><strong>Trade Connect：</strong>Unityで制作したオリジナルパズル・シミュレーションゲーム</li>
-          <li><strong>Minecraft オリジナルMod：</strong>Javaを用いた機能拡張Modの設計・開発</li>
+          <li><strong>Minecraft オリジナルMod「ティータイムMOD」：</strong>Javaを用いた紅茶アイテム・特殊能力・軽量化処理の設計・開発</li>
         </ul>
+      </section>
+
+      <!-- Minecraft オリジナルMod「ティータイムMOD」紹介 -->
+      <section class="gothic-card">
+        <h3>⚜ Original Mod ― ティータイムMOD ―</h3>
+        <p class="section-desc">Javaで独自開発したオリジナルMinecraft Modです。現実の紅茶の産地や特徴を再現しつつ、ゲームが重くならない内部処理の最適化にこだわって実装しました。</p>
+
+        <!-- 1. ダージリン -->
+        <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(140, 109, 70, 0.4);">
+          <h4 style="font-size: 1.15rem; margin-bottom: 8px;">🫖 1. ダージリン ― Darjeeling ―</h4>
+          <p style="margin-bottom: 10px; line-height: 1.7;">
+            <strong>【生成バイオーム】</strong>現実のインドの高地を再現し、白い花が咲き誇る険しい山脈バイオームにのみ生成されます。<br>
+            <strong>【特殊効果・技術的工夫】</strong>入ると凍死してしまう恐怖の「粉雪ダメージ」の処理を書き換えました。ゲーム側がダメージを与えようとした瞬間に処理をキャンセルするため、どれだけ粉雪に埋もれてもノーダメージで探索が可能です！
+          </p>
+          <div class="media-container" style="align-items: center;">
+            <div class="media-item">
+              <img src="スクリーンショット 2026-12-14 0.22.53.png" alt="ダージリン スクリーンショット" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid #8c6d46;">
+            </div>
+            <div class="media-item">
+              <div class="iframe-wrapper youtube-ratio">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ksH4ohTgAYg?si=R-A_sDRM8BQ4q_IF" title="ダージリン効果動画" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. セイロンティー -->
+        <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(140, 109, 70, 0.4);">
+          <h4 style="font-size: 1.15rem; margin-bottom: 8px;">🫖 2. セイロンティー ― Ceylon Tea ―</h4>
+          <p style="margin-bottom: 10px; line-height: 1.7;">
+            <strong>【生成バイオーム】</strong>年中温暖な気候をベースに、美しいヒスイランが咲く熱帯のジャングルに生成されます。<br>
+            <strong>【特殊効果・技術的工夫】</strong>経験値獲得量がアップする『経験値4倍システム』を実装しました。ゲームが重くならないよう経験値の玉を増殖させるのではなく「データの上書き」を採用。プレイヤーが経験値を拾った瞬間に割り込み、玉に含まれる経験値量を内部計算でダイレクトに4倍へ書き換えて吸い込ませています！
+          </p>
+          <div class="media-container" style="align-items: center;">
+            <div class="media-item">
+              <img src="スクリーンショット 2026-12-14 0.23.02.png" alt="セイロンティー スクリーンショット" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid #8c6d46;">
+            </div>
+            <div class="media-item">
+              <div class="iframe-wrapper youtube-ratio">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/6Zblyce3dBk?si=g-Od_ZvQnyO0ShlM" title="セイロンティー効果動画" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. セーデルブレンド -->
+        <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(140, 109, 70, 0.4);">
+          <h4 style="font-size: 1.15rem; margin-bottom: 8px;">🫖 3. セーデルブレンド ― Söderblandning ―</h4>
+          <p style="margin-bottom: 10px; line-height: 1.7;">
+            <strong>【コンセプト・クラフト】</strong>マイクラ発祥の地スウェーデンで生まれ、現在もノーベル賞の晩餐会で出される最高級のフレーバーティーです。バラや矢車菊といった華やかなお花がブレンドされている特徴を活かし、ゲーム内のクラフトレシピにも実際のバラや矢車菊を要求するこだわりを詰め込みました。<br>
+            <strong>【特殊効果・技術的工夫】</strong>歩くだけで周囲の植物が育つ『自動農業』の魔法を実装しました。本来のコードでは1秒間に20回も周囲をスキャンする必要がありますが、『あえて10%の確率』だけで発動する設計にすることでサーバー・クライアントへの負荷を大幅に軽減し、快適な動作を実現しました！
+          </p>
+          <div class="media-container" style="align-items: center;">
+            <div class="media-item">
+              <img src="スクリーンショット 2026-12-14 0.23.13.png" alt="セーデルブレンド スクリーンショット" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid #8c6d46;">
+            </div>
+            <div class="media-item">
+              <div class="iframe-wrapper youtube-ratio">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/sc2wsgT8geA?si=linsN-Zk3yj72z3W" title="セーデルブレンド効果動画" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- 建築写真集 -->
